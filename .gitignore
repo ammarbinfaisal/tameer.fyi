@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Blender autosave backups
+*.blend1
+
+# Poly Haven source textures: re-download with `node blender/fetch_textures.mjs`
+blender/textures/

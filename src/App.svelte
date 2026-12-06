@@ -39,7 +39,7 @@
     {
       tag: '02 — Residences',
       title: 'Homes of quiet distinction in Aligarh & Lucknow.',
-      body: 'From the scholarly avenues of Aligarh to the Nawabi grace of Lucknow, we conceive, build and sell our own apartment residences, where old-world tehzeeb meets the ease of modern living.',
+      body: 'From the scholarly avenues of Aligarh to the Nawabi grace of Lucknow, we plan, construct and sell our own apartment residences, where old-world tehzeeb meets the ease of modern living.',
       cities: true,
     },
     {
@@ -50,7 +50,7 @@
     {
       tag: '04 — Possession',
       title: 'And then, the keys are yours.',
-      body: 'One developer from the first brick to the final handover. No intermediaries, transparent pricing and paperwork that is as clear as the view from your window.',
+      body: 'One company from the land to the final handover. Because every project is our own, there are no intermediaries: just transparent pricing and paperwork as clear as the view from your window.',
       cta: true,
     },
   ]
@@ -69,7 +69,7 @@
   ]
 
   const promises = [
-    ['Our own projects', 'We acquire, design, build and sell every building ourselves, so one name answers for all of it.'],
+    ['Only our own projects', 'We buy the land, design, construct and sell every building ourselves. We don’t take construction work for hire, so one name answers for all of it.'],
     ['Built to endure', 'Structural engineering, materials and site supervision held to the standard of a home we would live in.'],
     ['Plans that breathe', 'Natural light, cross-ventilation and layouts that make every square foot earn its place.'],
     ['Clear from day one', 'Transparent pricing, documented specifications and possession timelines we put in writing.'],
@@ -77,7 +77,7 @@
 
   const stats = [
     ['02', 'Cities: Aligarh & Lucknow'],
-    ['100%', 'Self-developed projects'],
+    ['100%', 'Our own projects, never for hire'],
     ['01', 'Focus: apartment living'],
     ['∞', 'Attention to detail'],
   ]
@@ -119,13 +119,13 @@
     <div class="chapters">
       <article class="chapter hero" use:reveal={{ repeat: true, threshold: 0.2 }}>
         <div class="copy">
-          <p class="eyebrow fx" style="--d:0">Apartment Developers · Aligarh · Lucknow</p>
+          <p class="eyebrow fx" style="--d:0">Real Estate &amp; Construction · Aligarh · Lucknow</p>
           <h1 class="split">
             {#each words('We build what lasts.') as w, i}<span class="wl"><span class="w" style="--i:{i}">{w}</span></span>{' '}{/each}
           </h1>
           <p class="lede fx" style="--d:5">
-            Tameer Infra Developers creates and sells its own apartment residences in Aligarh and
-            Lucknow: homes conceived with care and built floor by floor.
+            Tameer Infra Developers is a real estate construction company that builds only its own
+            projects: apartment residences in Aligarh and Lucknow, planned, built and sold by us, floor by floor.
           </p>
           <div class="actions fx" style="--d:7">
             <a href="#residences" class="btn primary">Explore residences</a>
@@ -186,7 +186,7 @@
     <header use:reveal>
       <p class="tag fx">Why Tameer</p>
       <h2 class="split">
-        {#each words('We are not contractors. We are your developer.') as w, i}<span class="wl"><span class="w" style="--i:{i}">{w}</span></span>{' '}{/each}
+        {#each words('We don’t build for hire. We build our own.') as w, i}<span class="wl"><span class="w" style="--i:{i}">{w}</span></span>{' '}{/each}
       </h2>
     </header>
     <div class="grid" use:reveal>

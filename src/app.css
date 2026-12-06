@@ -6,7 +6,7 @@
   --line: #ddd4c6; /* hairlines */
   --ink: #2a211b; /* primary text: warm near-black (14.1:1) */
   --muted: #5c636b; /* secondary text: cool slate, recedes (5.5:1) */
-  --accent: #d0672e; /* lakhori-brick terracotta: fills, bars, crane (non-text 3.3:1) */
+  --accent: #d0672e; /* lakhori-brick terracotta: fills, bars, roof band (non-text 3.3:1) */
   --accent-ink: #a3461b; /* accent for small text and hover fills (5.5:1) */
   --accent-soft: #f1dccb; /* tint: selection, subtle highlights */
   --link: #2f5a70; /* cool slate-blue: inline links, keeps blue = link (6.7:1) */
